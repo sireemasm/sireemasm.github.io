@@ -51,11 +51,11 @@ h1{font-size:clamp(32px,4vw,48px);line-height:1.05;letter-spacing:-.03em;font-we
 .act.main:hover{background:var(--clay);border-color:var(--clay);color:#fff}
 
 /* register band */
-.reg{background:#2b2725;color:var(--sand);overflow:hidden}
+.reg .wrap,.len .wrap{background:#2b2725;color:var(--sand);border-radius:18px;overflow:hidden}.len{margin-top:clamp(20px,2.6vw,32px)}
 .reg .wrap,.len .wrap{padding-block:clamp(40px,5vw,68px)}
 .regtop{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px clamp(32px,6vw,96px);align-items:start;margin-bottom:clamp(26px,3vw,40px)}
-.regtop h3{font-size:clamp(20px,2vw,25px);line-height:1.2;letter-spacing:-.015em}.regtop h3+p{margin-top:12px}.demo{font-size:16px;line-height:1.3;margin:6px 0 10px}.reg .demo{color:#fff}
-.reg .regtop h3{color:#fff}.regtop p{max-width:34em}
+.regtop h3{font-size:clamp(20px,2vw,25px);line-height:1.2;letter-spacing:-.015em}.regtop h3+p{margin-top:12px}.demo{font-size:16px;line-height:1.3;margin:6px 0 10px}.demo{color:#fff}
+.regtop h3{color:#fff}.regtop p{max-width:34em}
 .regbody{display:grid;grid-template-columns:minmax(240px,290px) minmax(0,1fr);gap:clamp(28px,4.5vw,60px)}
 .pad{position:relative;aspect-ratio:1;border:1px solid #57504b;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;
   background:radial-gradient(circle at var(--px,50%) var(--py,50%),color-mix(in srgb,var(--c,#f7e9e2) 42%,transparent),transparent 46%)}
@@ -83,37 +83,34 @@ h1{font-size:clamp(32px,4vw,48px);line-height:1.05;letter-spacing:-.03em;font-we
 .plot .z{stroke:#57504b;stroke-width:1}
 .note{margin-top:28px;font-size:14px;color:#c0b6af;max-width:62em}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.reg :focus-visible{outline-color:#fff}.reg a:hover{color:#fff}
+.reg :focus-visible,.len :focus-visible{outline-color:#fff}.reg a:hover,.len a:hover{color:#fff}
 
 /* vowel length band */
-.len{background:#fbf5f1;overflow:hidden}
-.len .note{color:var(--grey)}
 .lctl{align-self:start}
-.lctl label{display:block;font-weight:600}
-.lctl input{width:100%;margin:12px 0 2px;accent-color:var(--clay);cursor:pointer;height:24px}
-.lends{display:flex;justify-content:space-between;font-size:14px;color:var(--grey)}
+.lctl label{display:block;color:#fff;font-weight:600}
+.lctl input{width:100%;margin:12px 0 2px;accent-color:#f08a63;cursor:pointer;height:24px}
+.lends{display:flex;justify-content:space-between;font-size:14px;color:#c0b6af}
 .word+.word{margin-top:20px}
-.word h4{font-size:16px;line-height:1.3}
-.stage{position:relative;height:clamp(104px,10vw,132px);margin-top:6px;border-bottom:1px solid #2b2725}
+.word h4{color:#fff;font-size:16px;line-height:1.3}
+.stage{position:relative;height:clamp(104px,10vw,132px);margin-top:6px;border-bottom:1px solid #c0b6af}
 .stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .stage path{vector-effect:non-scaling-stroke}
-.stage .c{fill:#2b2725;fill-opacity:.1;stroke:#2b2725;stroke-width:1.75}
-.stage .v{fill:var(--clay);fill-opacity:.2;stroke:var(--clay);stroke-width:2.5}
-.stage .p{fill:var(--clay)}
-.stage .grid{stroke:#e7d7ce;stroke-width:1}.stage .ref{stroke:#2b2725;stroke-dasharray:3 4}
+.stage .c{fill:#fff;fill-opacity:.1;stroke:#f7e9e2;stroke-width:1.75}
+.stage .v{fill:#f08a63;fill-opacity:.22;stroke:#f08a63;stroke-width:2.5}
+.stage .p{fill:#f08a63}
+.stage .grid{stroke:#57504b;stroke-width:1}.stage .ref{stroke:#fff;stroke-dasharray:3 4}
 .stage span{position:absolute;transform:translateX(-50%);font-size:16px;line-height:1;pointer-events:none}
-.stage span.vl{color:#fff;bottom:12px;font-weight:600}.stage span.cl{top:2px}
-.time{font-size:14px;color:var(--grey);margin-top:6px;text-align:right}
-.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:var(--grey);margin-top:8px}
+.stage span.vl{color:#2b2725;bottom:12px;font-weight:600}.stage span.cl{top:2px}
+.time{font-size:14px;color:#c0b6af;margin-top:6px;text-align:right}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;color:#c0b6af;margin-top:8px}
 .key b{display:inline-block;width:14px;height:14px;margin-right:7px;vertical-align:-2px}
 
 /* sections */
 main section.wrap{padding-block:clamp(44px,5.5vw,76px)}
-#research>section.wrap{padding-bottom:24px}
 h2{font-size:clamp(25px,2.6vw,32px);line-height:1.15;letter-spacing:-.02em;font-weight:600}
 .lead{font-size:16px;line-height:1.6;max-width:42em;margin-top:18px;text-wrap:pretty}
 .lead+.lead{margin-top:.8em;color:var(--grey)}
-.now{margin-top:clamp(36px,4vw,52px)}.sub.now{font-size:clamp(24px,2.5vw,28px);letter-spacing:-.025em}
+.projects{background:#f6ece4;padding-block:clamp(36px,4.5vw,60px)}.now{margin-bottom:clamp(18px,2vw,26px)}.sub.now{font-size:clamp(24px,2.5vw,28px);letter-spacing:-.025em}
 .pubhead{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;padding-bottom:14px;border-bottom:2px solid #2b2725}
 .sub{font-size:20px;letter-spacing:-.01em;line-height:1.2;font-weight:600}
 .filter{display:flex;gap:4px;flex-wrap:wrap}
@@ -178,7 +175,7 @@ h2{font-size:clamp(26px,2.8vw,32px);font-weight:700;letter-spacing:-.03em}
 .lead{max-width:46em}.lead+.lead{color:inherit}
 .sub{font-weight:700;font-size:21px;letter-spacing:-.02em}
 .regtop h3{font-weight:700;font-size:clamp(20px,2vw,24px);letter-spacing:-.02em}
-.reg a,.reg a:hover{text-decoration-color:#f08a63}
+.reg a,.reg a:hover,.len a,.len a:hover{text-decoration-color:#f08a63}
 .lead,.note,.regtop p{text-wrap:pretty}
 .pubhead{border-bottom-width:1px}
 .diss .sub{border-bottom-width:1px}.diss.solo{margin-top:0}.diss.solo .sub{display:none}
@@ -203,6 +200,13 @@ footer h2{color:#fff}
   .js .menu .btn{display:block;text-align:center;margin-top:20px;padding:11px 16px;font-size:17px}
   html:not(.js) .bar .wrap{flex-wrap:wrap;padding-block:10px}html:not(.js) .menu{flex-wrap:wrap;margin:0;gap:8px 20px}
 }
+@media (max-width:1100px){.reg,.len{padding-inline:12px}}
+@media (max-width:820px){.reg .wrap,.len .wrap{border-radius:14px;padding-inline:18px}}
+@media (max-width:480px){.acts{gap:8px}.act{padding:8px 12px;font-size:15px}}
+/* line between the introduction and Research, same as the one above Others */
+#research{border-top:1px solid var(--rule)}
+/* register buttons: outlined, and filled with the colour of their end of the plot under the mouse */
+.sets [data-s="-1"]:hover{background:#74bebc;border-color:#74bebc;color:#2b2725}.sets [data-s="1"]:hover{background:#f08a63;border-color:#f08a63;color:#2b2725}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -234,6 +238,7 @@ footer h2{color:#fff}
       </div>
       <div class="acts">
         <a class="act main" href="https://sireemasm.github.io/files/CV.pdf">Read my CV</a>
+        <a class="act" href="#publications">Publications</a>
         <a class="act" href="mailto:s.maspong@phonetik.uni-muenchen.de">Email me</a>
       </div>
     </div>
@@ -245,15 +250,17 @@ footer h2{color:#fff}
     <p class="lead">I study how the sounds of languages change over time. I work with two kinds of evidence: historical sources, such as inscriptions and poetry, and experiments on how people produce and perceive speech today.</p>
     <p class="lead">Most of my research is on languages of Southeast Asia, including Thai, Khmer, Mon, Khmu, Moklen and Pattani Malay. I focus on how tone and register emerge and change.</p>
     <p class="lead">Another line of research concerns length contrasts, both vowel and consonantal. I work with acoustic and articulatory data and investigate how length is controlled in speech production, which may offer clues to how sound changes involving length come about.</p>
-
-    <h3 class="sub now">Current work</h3>
   </section>
+
+  <!-- cream section: the heading and both project panels -->
+  <div class="projects">
+  <div class="wrap"><h3 class="sub now">Current work</h3></div>
 
   <!-- Register band: delete this whole section, and the "register" part of the script, to remove it -->
   <section class="reg" aria-labelledby="regh"><div class="wrap">
     <div class="regtop">
       <div><h3 id="regh">Register and tonogenesis</h3><p>Some languages distinguish words by tonation, a continuum between tone and register that combines properties such as pitch, voice quality and vowel quality. This project asks how these contrasts are realized, how they arise, and which pathways they can take in sound change. I look at languages at different stages of registrogenesis and tonogenesis in Southeast Asia, such as Mon, Khmer and Khmu.</p></div>
-      <div><h4 class="demo">Voice register in motion</h4><p>In Mon, high and low register differ in pitch and in voice quality at the same time. Drag the point: two scores reshape all four measures together.</p></div>
+      <div><h4 class="demo">Voice register in motion</h4><p>In Mon, high and low register differ in both pitch and voice quality. These co-vary, suggesting a shared laryngeal mechanism rather than independent control of pitch and voice quality. Drag the point: two scores reshape all four measures together.</p></div>
     </div>
     <div class="regbody">
       <div class="padcol">
@@ -290,11 +297,12 @@ footer h2{color:#fff}
       <div>
         <div id="words"></div>
         <div class="time" aria-hidden="true">Time →</div>
-        <div class="key"><span><b style="background:#dad4cf;border:1.75px solid #2b2725"></b>Consonant</span><span><b style="background:var(--clay)"></b>Vowel, with the plateau filled in</span><span><b style="height:0;border-top:1.5px dashed #2b2725;vertical-align:4px"></b>Height of the short vowel</span></div>
+        <div class="key"><span><b style="background:#45403d;border:1.75px solid #f7e9e2"></b>Consonant</span><span><b style="background:#f08a63"></b>Vowel, with the plateau filled in</span><span><b style="height:0;border-top:1.5px dashed #fff;vertical-align:4px"></b>Height of the short vowel</span></div>
       </div>
     </div>
     <p class="note">Mean articulatory timing of the vowel and consonant movements in /mam/ with a short and a long vowel at different speaking rates, based on <a href="https://www.researchgate.net/publication/403774362_The_multidimensional_articulatory_implementation_of_vowel_length_contrasts_Articulatory_evidence_from_Thai">Maspong, Burroni, Hoole &amp; Kirby (preprint)</a>. Vowel height follows mean tongue displacement for /a/ and /aː/ across all rates; consonant height is schematic.</p>
   </div></section>
+  </div>
   </div>
 
   <section class="wrap" id="publications">
@@ -522,7 +530,7 @@ footer h2{color:#fff}
     e.innerHTML='<h4>'+l[1]+'</h4><p>'+l[2]+'</p><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line class="z" x1="0" x2="100" y1="50" y2="50"/>'+g+'<path class="a"/><path class="m" d="'+line(curve(d,0,0))+'"/><path class="n"/></svg>';
     box.appendChild(e); return {d:d,a:e.querySelector('.a'),n:e.querySelector('.n'),back:line(curve(d,0,0).reverse()).slice(1)};
   });
-  var mix=function(t){var a=[253,240,232],b=[240,138,99];return 'rgb('+a.map(function(v,i){return Math.round(v+(b[i]-v)*t)})+')'};
+  var mix=function(t){var a=[116,190,188],b=[240,138,99];return 'rgb('+a.map(function(v,i){return Math.round(v+(b[i]-v)*t)})+')'};
   var draw=function(){
     P.forEach(function(p){var l=line(curve(p.d,S[0],S[1])); p.n.setAttribute('d',l); p.a.setAttribute('d',l+'L'+p.back+'Z')});
     reg.style.setProperty('--px',(50+S[0]*42)+'%'); reg.style.setProperty('--py',(50-S[1]*42)+'%'); reg.style.setProperty('--c',mix((S[0]+1)/2));
